@@ -31,3 +31,22 @@ Proyek ini bertujuan untuk menganalisis kualitas udara berdasarkan data PM2.5 se
 3. Jalankan streamlit:
     python -m streamlit run dashboard.py
 4. Buka di browser
+
+## Akses Dashboard (Online)
+
+Dashboard dapat diakses secara online melalui link berikut:
+
+https://air-qualityjasmine-b6tfb6rjcbjyxdzxarbujd.streamlit.app/
+
+Pengguna tidak perlu melakukan instalasi apapun, cukup membuka link tersebut melalui browser.
+
+## Setup Virtual Environment
+
+1. Buat virtual environment:
+python -m venv venv
+
+2. Aktifkan:
+venv\Scripts\activate
+
+3. Install dependencies:
+pip install -r requirements.txt
